@@ -1,0 +1,17 @@
+16
+#about-us
+#delivery-information
+#privacy-policy
+#terms-conditions
+#contact-us
+#returns-footer
+#site-map
+#brands
+#gift-certificates
+#affiliate
+#specials
+#support-center
+#footer-my-account
+#footer-order-history
+#footer-wish-list
+#footer-newsletter

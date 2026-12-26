@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Back | Sign In</title>
+  <style>
+    :root {
+      --ink: #18224b;
+      --muted: #687198;
+      --primary: #6c63ff;
+      --primary-dark: #5548ea;
+      --surface: rgba(255, 255, 255, 0.94);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255, 190, 92, 0.55), transparent 26%),
+        radial-gradient(circle at 90% 78%, rgba(75, 214, 211, 0.48), transparent 28%),
+        linear-gradient(135deg, #ece8ff 0%, #f9f6ff 45%, #e6f9f8 100%);
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      width: 22rem;
+      height: 22rem;
+      border-radius: 50%;
+      filter: blur(4px);
+      opacity: 0.48;
+      pointer-events: none;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    body::before {
+      top: -9rem;
+      right: -6rem;
+      background: #9c8cff;
+    }
+
+    body::after {
+      bottom: -11rem;
+      left: -7rem;
+      background: #67ddd5;
+      animation-delay: -4s;
+    }
+
+    .login-shell {
+      position: relative;
+      z-index: 1;
+      width: min(92vw, 950px);
+      min-height: 590px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 28px;
+      background: var(--surface);
+      box-shadow: 0 30px 80px rgba(68, 55, 130, 0.22);
+      backdrop-filter: blur(18px);
+    }
+
+    .welcome-panel {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 54px;
+      overflow: hidden;
+      color: #fff;
+      background: linear-gradient(145deg, #6c63ff, #8d56d7 58%, #e786b4);
+    }
+
+    .welcome-panel::before {
+      content: "";
+      position: absolute;
+      width: 270px;
+      height: 270px;
+      right: -130px;
+      bottom: -80px;
+      border: 32px solid rgba(255, 255, 255, 0.13);
+      border-radius: 50%;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.18);
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+    }
+
+    .brand-mark svg {
+      width: 24px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .welcome-copy {
+      position: relative;
+      z-index: 1;
+      margin: auto 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      margin-bottom: 18px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 380px;
+      margin: 0 0 18px;
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      line-height: 0.98;
+      letter-spacing: -0.055em;
+    }
+
+    .welcome-copy p {
+      max-width: 330px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .dots {
+      display: flex;
+      gap: 8px;
+    }
+
+    .dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.38);
+    }
+
+    .dots span:first-child {
+      width: 26px;
+      border-radius: 999px;
+      background: #fff;
+    }
+
+    .form-panel {
+      display: grid;
+      place-items: center;
+      padding: 48px clamp(32px, 7vw, 72px);
+    }
+
+    .form-wrap {
+      width: min(100%, 390px);
+    }
+
+    .form-heading {
+      margin-bottom: 34px;
+    }
+
+    .form-heading h2 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 4vw, 2.7rem);
+      letter-spacing: -0.04em;
+    }
+
+    .form-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 9px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .input-box {
+      position: relative;
+    }
+
+    .input-icon {
+      position: absolute;
+      top: 50%;
+      left: 16px;
+      width: 20px;
+      height: 20px;
+      transform: translateY(-50%);
+      fill: none;
+      stroke: #8790b3;
+      stroke-width: 1.8;
+      pointer-events: none;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      height: 54px;
+      padding: 0 46px;
+      border: 1px solid #dce0ef;
+      border-radius: 14px;
+      outline: none;
+      background: #fbfbfe;
+      color: var(--ink);
+      font: inherit;
+      transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus {
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(108, 99, 255, 0.12);
+    }
+
+    .password-toggle {
+      position: absolute;
+      top: 50%;
+      right: 14px;
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      transform: translateY(-50%);
+      border: 0;
+      border-radius: 9px;
+      background: transparent;
+      color: #8790b3;
+      cursor: pointer;
+    }
+
+    .password-toggle:hover {
+      background: #eeeefe;
+      color: var(--primary);
+    }
+
+    .form-options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 8px 0 26px;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+    }
+
+    .forgot {
+      color: var(--primary);
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .forgot:hover {
+      text-decoration: underline;
+    }
+
+    .sign-in {
+      width: 100%;
+      height: 56px;
+      border: 0;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), #8b60e8);
+      box-shadow: 0 12px 28px rgba(108, 99, 255, 0.3);
+      color: #fff;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .sign-in:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(108, 99, 255, 0.38);
+    }
+
+    .sign-in:active {
+      transform: translateY(0);
+    }
+
+    .signup {
+      margin: 25px 0 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .signup a {
+      color: var(--primary);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .signup a:hover {
+      text-decoration: underline;
+    }
+
+    .status {
+      min-height: 22px;
+      margin: 16px 0 0;
+      text-align: center;
+      color: #0d8a73;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(24px) rotate(8deg); }
+    }
+
+    @media (max-width: 760px) {
+      body {
+        overflow: auto;
+        padding: 24px 0;
+      }
+
+      .login-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .welcome-panel {
+        min-height: 260px;
+        padding: 34px;
+      }
+
+      .welcome-copy {
+        margin: 42px 0 26px;
+      }
+
+      h1 {
+        font-size: 2.7rem;
+      }
+
+      .welcome-copy p,
+      .dots {
+        display: none;
+      }
+
+      .form-panel {
+        padding: 42px 28px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="login-shell">
+    <section class="welcome-panel" aria-label="Welcome">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2l7 4v8c0 4-2.8 7-7 8-4.2-1-7-4-7-8V6l7-4z"></path>
+            <path d="M8.5 12l2.2 2.2 4.8-5"></path>
+          </svg>
+        </span>
+        Northstar
+      </div>
+
+      <div class="welcome-copy">
+        <span class="eyebrow">Welcome back</span>
+        <h1>Your space is waiting.</h1>
+        <p>Sign in to continue where you left off and make something amazing today.</p>
+      </div>
+
+      <div class="dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <header class="form-heading">
+          <h2>Sign in</h2>
+          <p>Enter your details to access your account.</p>
+        </header>
+
+        <form id="loginForm">
+          <div class="field">
+            <label for="username">Username</label>
+            <div class="input-box">
+              <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="3.5"></circle>
+                <path d="M5.5 20c.7-4 3-6 6.5-6s5.8 2 6.5 6"></path>
+              </svg>
+              <input id="username" name="username" type="text" placeholder="Enter your username" autocomplete="username" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="input-box">
+              <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5" y="10" width="14" height="10" rx="2"></rect>
+                <path d="M8.5 10V7.5a3.5 3.5 0 017 0V10"></path>
+              </svg>
+              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">
+                <span aria-hidden="true">👁</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="remember" for="remember">
+              <input id="remember" name="remember" type="checkbox">
+              Remember me
+            </label>
+            <a class="forgot" href="#forgot">Forgot password?</a>
+          </div>
+
+          <button class="sign-in" type="submit">Sign IN</button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="signup">New here? <a id="signupLink" href="#signup">Sign UP</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById('loginForm');
+    const status = document.getElementById('status');
+    const password = document.getElementById('password');
+    const passwordToggle = document.querySelector('.password-toggle');
+
+    passwordToggle.addEventListener('click', () => {
+      const showPassword = password.type === 'password';
+      password.type = showPassword ? 'text' : 'password';
+      passwordToggle.setAttribute('aria-label', showPassword ? 'Hide password' : 'Show password');
+      passwordToggle.setAttribute('aria-pressed', String(showPassword));
+      passwordToggle.querySelector('span').textContent = showPassword ? '🙈' : '👁';
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const username = document.getElementById('username').value.trim();
+      status.textContent = `Welcome back, ${username}! Sign-in details received.`;
+    });
+
+    document.getElementById('signupLink').addEventListener('click', (event) => {
+      event.preventDefault();
+      status.textContent = 'Sign-up page coming soon!';
+    });
+  </script>
+</body>
+</html>

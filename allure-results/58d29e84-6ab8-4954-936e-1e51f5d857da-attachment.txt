@@ -1,0 +1,6 @@
+Main frame — practice playground
+Total Playwright frames: 4
+ : https://app.thetestingacademy.com/playwright/frames/multi-frames
+side : https://app.thetestingacademy.com/playwright/frames/side-frame
+main : https://app.thetestingacademy.com/playwright/frames/main-frame
+footer : https://app.thetestingacademy.com/playwright/frames/footer-frame

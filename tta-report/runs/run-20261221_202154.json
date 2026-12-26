@@ -1,0 +1,6 @@
+{
+  "runId": "20261221_202154",
+  "tests": {
+    "chromium › 10_Web_tables\\25_WT_Pagination.spec.ts › Verify the Pagination example from the Webtable": "passed"
+  }
+}

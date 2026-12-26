@@ -1,0 +1,6 @@
+{
+  "runId": "20261218_181214",
+  "tests": {
+    "chromium › 10_Web_tables\\23_WT2.spec.ts › Verify the Webtable example for printing all the inner text": "passed"
+  }
+}

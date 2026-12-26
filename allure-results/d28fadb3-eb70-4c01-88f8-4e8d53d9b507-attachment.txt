@@ -1,0 +1,6 @@
+{
+  "email": "pumarpalli@gmail.com",
+  "passwordLength": 9,
+  "when": "5:47:58 PM"
+}
+getByTestId('counter-cart').getByTestId('counter-value').first()

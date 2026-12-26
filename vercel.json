@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/tests/Tasks/login.html"
+    }
+  ]
+}

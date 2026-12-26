@@ -1,0 +1,6 @@
+{
+  "runId": "20261226_130925",
+  "tests": {
+    "chromium › 14_SVG\\37_SVG_Basic.spec.ts › Verify the SVG image elements": "passed"
+  }
+}

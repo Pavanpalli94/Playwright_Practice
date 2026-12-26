@@ -1,0 +1,6 @@
+{
+  "runId": "20261216_162856",
+  "tests": {
+    "chromium › 01_Playwright_basics\\01_example.spec.ts › has title": "passed"
+  }
+}

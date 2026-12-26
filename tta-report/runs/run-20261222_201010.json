@@ -1,0 +1,6 @@
+{
+  "runId": "20261222_201010",
+  "tests": {
+    "chromium › 12_iFrame_Locators\\31_Frameset.spec.ts › Verify the Frameset example": "passed"
+  }
+}

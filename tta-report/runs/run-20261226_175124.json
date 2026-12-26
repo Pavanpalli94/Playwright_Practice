@@ -1,0 +1,6 @@
+{
+  "runId": "20261226_175124",
+  "tests": {
+    "chromium › 15_Shadow_DOM\\42_Shadow_DOM.spec.ts › Verify the Shadow DOM feature": "timedOut"
+  }
+}

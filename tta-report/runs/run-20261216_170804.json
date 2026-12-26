@@ -1,0 +1,6 @@
+{
+  "runId": "20261216_170804",
+  "tests": {
+    "chromium › 08_CustomReporter\\17_TTACart_CustomReporter.spec.ts › TTA Cart locked_out_user @epic": "passed"
+  }
+}

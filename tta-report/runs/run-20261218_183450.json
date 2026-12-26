@@ -1,0 +1,6 @@
+{
+  "runId": "20261218_183450",
+  "tests": {
+    "chromium › 10_Web_tables\\24_WT_Checkbox.spec.ts › Verify the webtable example for selecting the checkbox": "passed"
+  }
+}

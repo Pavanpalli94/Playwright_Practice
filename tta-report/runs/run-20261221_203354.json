@@ -1,0 +1,7 @@
+{
+  "runId": "20261221_203354",
+  "tests": {
+    "chromium › 10_Web_tables\\26_WT_Pagination.spec.ts › Verify the TestCase2": "passed",
+    "chromium › 10_Web_tables\\26_WT_Pagination.spec.ts › Verify the TestCase1": "passed"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "id": "rect-amber",
+  "testid": "shape-rect-amber",
+  "ariaLabel": "Amber rectangle"
+}

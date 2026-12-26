@@ -1,0 +1,6 @@
+{
+  "runId": "20261222_192749",
+  "tests": {
+    "chromium › 12_iFrame_Locators\\30_iFrame.spec.ts › Verify the Textbox, custom dropdowns in iFrames": "passed"
+  }
+}

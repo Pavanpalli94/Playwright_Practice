@@ -1,0 +1,6 @@
+{
+  "quarter": "Q4",
+  "value": 92,
+  "testid": "bar-q4"
+}
+Rating: 4 / 5
