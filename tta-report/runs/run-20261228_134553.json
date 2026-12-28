@@ -1,0 +1,6 @@
+{
+  "runId": "20261228_134553",
+  "tests": {
+    "chromium › Tasks\\Dec4th_Wingify_ErrorMsg.spec.ts › Verify the error message for Wingify email field": "passed"
+  }
+}
