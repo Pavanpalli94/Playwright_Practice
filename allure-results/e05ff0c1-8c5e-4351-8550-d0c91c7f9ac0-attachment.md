@@ -1,0 +1,496 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Tasks\Dec7th_Task2_CSSSelector.spec.ts >> CSS Selectors usage in login page
+- Location: tests\Tasks\Dec7th_Task2_CSSSelector.spec.ts:2:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.check: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('checkbox')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - 'region "Announcement: Playwright Automation Mastery new batch" [ref=e2]':
+    - generic [ref=e3]: LIVE
+    - link "Playwright Automation Mastery" [ref=e5] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - generic [ref=e6]: New batch
+    - generic [ref=e7]: "|"
+    - generic [ref=e8]:
+      - text: Code
+      - code [ref=e9]: PROMODE
+    - link "Enroll" [ref=e10] [cursor=pointer]:
+      - /url: https://class.thetestingacademy.com/playwright-automation-mastery-course
+    - link "Chat on WhatsApp" [ref=e11] [cursor=pointer]:
+      - /url: https://sdet.live/WhatsApp
+      - text: ☎
+    - button "Dismiss banner" [ref=e12] [cursor=pointer]: ×
+  - generic [ref=e13]:
+    - complementary "Practice navigation" [ref=e14]:
+      - generic [ref=e15]:
+        - link "T The Testing Academy" [ref=e16] [cursor=pointer]:
+          - /url: /playwright/index.html
+          - generic [ref=e17]: T
+          - strong [ref=e19]: The Testing Academy
+        - button "Toggle sidebar" [ref=e20] [cursor=pointer]
+      - generic [ref=e24]:
+        - searchbox "/" [ref=e28]
+        - generic [ref=e29]: /
+      - navigation [ref=e30]:
+        - generic [ref=e31]:
+          - button "JavaScript" [expanded] [ref=e32] [cursor=pointer]
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "Overview" [ref=e41] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/index.html
+            - listitem [ref=e47]:
+              - link "Foundations (ch 1-4)" [ref=e48] [cursor=pointer]:
+                - /url: /playwright/learn/javascript/foundations.html
+            - listitem [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e54]: Control flow (ch 5-7)
+                - generic [ref=e55]: soon
+            - listitem [ref=e56]:
+              - generic [ref=e57]:
+                - generic [ref=e59]: Data structures (ch 8-12)
+                - generic [ref=e60]: soon
+            - listitem [ref=e61]:
+              - generic [ref=e62]:
+                - generic [ref=e64]: Functions (ch 9 + 13)
+                - generic [ref=e65]: soon
+            - listitem [ref=e66]:
+              - generic [ref=e67]:
+                - generic [ref=e69]: Async (ch 14-15)
+                - generic [ref=e70]: soon
+            - listitem [ref=e71]:
+              - generic [ref=e72]:
+                - generic [ref=e74]: OOP (ch 16-17)
+                - generic [ref=e75]: soon
+            - listitem [ref=e76]:
+              - link "JS notes" [ref=e77] [cursor=pointer]:
+                - /url: /playwright/notes.html
+        - generic [ref=e84]:
+          - button "TypeScript" [expanded] [ref=e85] [cursor=pointer]
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - link "Overview" [ref=e94] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html
+            - listitem [ref=e100]:
+              - link "Setup + basics" [ref=e101] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-1
+            - listitem [ref=e104]:
+              - link "Types deep dive" [ref=e105] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-2
+            - listitem [ref=e108]:
+              - link "Interfaces" [ref=e109] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-3
+            - listitem [ref=e112]:
+              - link "Enums" [ref=e113] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-4
+            - listitem [ref=e116]:
+              - link "Generics" [ref=e117] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-5
+            - listitem [ref=e120]:
+              - link "Access modifiers + classes" [ref=e121] [cursor=pointer]:
+                - /url: /playwright/learn/typescript/index.html#mod-6
+        - generic [ref=e124]:
+          - button "Playwright fundamentals" [expanded] [ref=e125] [cursor=pointer]
+          - list [ref=e132]:
+            - listitem [ref=e133]:
+              - link "Overview" [ref=e134] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/overview.html
+            - listitem [ref=e140]:
+              - link "Architecture deep dive" [ref=e141] [cursor=pointer]:
+                - /url: /playwright/playwright-e2e-architecture-blueprint.html
+            - listitem [ref=e144]:
+              - link "LangChain agent guide" [ref=e145] [cursor=pointer]:
+                - /url: /playwright/playwright-agent-with-langchain.html
+            - listitem [ref=e148]:
+              - link "Playwright MCP tutorial" [ref=e149] [cursor=pointer]:
+                - /url: /playwright/playwright-mcp.html
+            - listitem [ref=e152]:
+              - link "AI agents guide" [ref=e153] [cursor=pointer]:
+                - /url: /playwright/playwright-ai-agents.html
+            - listitem [ref=e156]:
+              - link "Curriculum hub" [ref=e157] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-fundamentals/index.html
+            - listitem [ref=e160]:
+              - link "Multiple Element Filter" [ref=e161] [cursor=pointer]:
+                - /url: /playwright/multiple_element_filter.html
+            - listitem [ref=e167]:
+              - link "Web Table Directory" [ref=e168] [cursor=pointer]:
+                - /url: /playwright/webtable.html
+            - listitem [ref=e176]:
+              - link "QA Profile Form" [ref=e177] [cursor=pointer]:
+                - /url: /playwright/tables/practice.html
+            - listitem [ref=e183]:
+              - link "Companies Table" [ref=e184] [cursor=pointer]:
+                - /url: /playwright/tables/webtable.html
+            - listitem [ref=e190]:
+              - link "Tall Buildings Table" [ref=e191] [cursor=pointer]:
+                - /url: /playwright/tables/webtable1.html
+            - listitem [ref=e196]:
+              - link "Custom Dropdowns" [ref=e197] [cursor=pointer]:
+                - /url: /playwright/tables/dropdowns.html
+            - listitem [ref=e203]:
+              - link "Select Box Variants" [ref=e204] [cursor=pointer]:
+                - /url: /playwright/tables/select-boxes.html
+            - listitem [ref=e210]:
+              - link "Sortable Admin Table" [ref=e211] [cursor=pointer]:
+                - /url: /playwright/tables/sortable.html
+            - listitem [ref=e218]:
+              - link "Cricket Scorecard" [ref=e219] [cursor=pointer]:
+                - /url: /playwright/tables/scorecard.html
+            - listitem [ref=e225]:
+              - link "Frames overview" [ref=e226] [cursor=pointer]:
+                - /url: /playwright/frames/index.html
+            - listitem [ref=e231]:
+              - link "Multi-frame frameset" [ref=e232] [cursor=pointer]:
+                - /url: /playwright/frames/multi-frames.html
+            - listitem [ref=e240]:
+              - link "Nested iframes" [ref=e241] [cursor=pointer]:
+                - /url: /playwright/frames/nested-iframes.html
+            - listitem [ref=e248]:
+              - link "Courses frameset" [ref=e249] [cursor=pointer]:
+                - /url: /playwright/frames/courses-frameset.html
+            - listitem [ref=e254]:
+              - link "SVG locators" [ref=e255] [cursor=pointer]:
+                - /url: /playwright/widgets/svg.html
+            - listitem [ref=e262]:
+              - link "Shadow DOM" [ref=e263] [cursor=pointer]:
+                - /url: /playwright/widgets/shadow-dom.html
+            - listitem [ref=e268]:
+              - link "Calendar / date picker" [ref=e269] [cursor=pointer]:
+                - /url: /playwright/widgets/calendar.html
+            - listitem [ref=e274]:
+              - link "Drag and drop" [ref=e275] [cursor=pointer]:
+                - /url: /playwright/widgets/dnd.html
+            - listitem [ref=e278]:
+              - link "Toasts and notifications" [ref=e279] [cursor=pointer]:
+                - /url: /playwright/widgets/toasts.html
+            - listitem [ref=e282]:
+              - link "Native dialogs" [ref=e283] [cursor=pointer]:
+                - /url: /playwright/widgets/dialogs.html
+            - listitem [ref=e288]:
+              - link "Hover menus" [ref=e289] [cursor=pointer]:
+                - /url: /playwright/widgets/hover-menu.html
+            - listitem [ref=e294]:
+              - link "Right-click menu" [ref=e295] [cursor=pointer]:
+                - /url: /playwright/widgets/context-menu.html
+            - listitem [ref=e300]:
+              - link "Keyboard navigation" [ref=e301] [cursor=pointer]:
+                - /url: /playwright/widgets/keyboard-form.html
+            - listitem [ref=e307]:
+              - link "Windows and Tabs" [ref=e308] [cursor=pointer]:
+                - /url: /playwright/widgets/windows-tabs.html
+            - listitem [ref=e311]:
+              - link "Upload and Download" [ref=e312] [cursor=pointer]:
+                - /url: /playwright/widgets/upload-download.html
+            - listitem [ref=e315]:
+              - link "Scroll" [ref=e316] [cursor=pointer]:
+                - /url: /playwright/widgets/scroll.html
+            - listitem [ref=e322]:
+              - link "Assertions (expect)" [ref=e323] [cursor=pointer]:
+                - /url: /playwright/widgets/expect.html
+            - listitem [ref=e328]:
+              - link "Test modifiers, hooks, data" [ref=e329] [cursor=pointer]:
+                - /url: /playwright/widgets/test-modifiers.html
+            - listitem [ref=e332]:
+              - link "Data-driven + POM" [ref=e333] [cursor=pointer]:
+                - /url: /playwright/widgets/data-driven.html
+            - listitem [ref=e340]:
+              - link "Network interception" [ref=e341] [cursor=pointer]:
+                - /url: /playwright/network/intercept.html
+            - listitem [ref=e346]:
+              - link "TTACart demo" [ref=e347] [cursor=pointer]:
+                - /url: /playwright/ttacart/index.html
+            - listitem [ref=e354]:
+              - link "TTAStays booking" [ref=e355] [cursor=pointer]:
+                - /url: /playwright/booking/index.html
+            - listitem [ref=e361]:
+              - link "Advance Playwright framework" [ref=e362] [cursor=pointer]:
+                - /url: /playwright/advance-framework.html
+        - generic [ref=e368]:
+          - button "Playwright API Testing" [expanded] [ref=e369] [cursor=pointer]
+          - list [ref=e376]:
+            - listitem [ref=e377]:
+              - link "Overview" [ref=e378] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/index.html
+            - listitem [ref=e384]:
+              - link "CRUD basics" [ref=e385] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/crud.html
+            - listitem [ref=e388]:
+              - link "Auth + Schema" [ref=e389] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/auth-schema.html
+            - listitem [ref=e392]:
+              - link "Network monitoring" [ref=e393] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-api/network.html
+        - generic [ref=e396]:
+          - button "Playwright BDD (Cucumber)" [expanded] [ref=e397] [cursor=pointer]
+          - list [ref=e405]:
+            - listitem [ref=e406]:
+              - link "Overview" [ref=e407] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/index.html
+            - listitem [ref=e413]:
+              - link "Setup + first run" [ref=e414] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/setup.html
+            - listitem [ref=e417]:
+              - link "Data-driven" [ref=e418] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/data-driven.html
+            - listitem [ref=e421]:
+              - link "CI + tags + env" [ref=e422] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cucumber/ci-tags-env.html
+        - generic [ref=e425]:
+          - button "Playwright DevOps" [expanded] [ref=e426] [cursor=pointer]
+          - list [ref=e435]:
+            - listitem [ref=e436]:
+              - link "NPM Registry (JFrog/Nexus)" [ref=e437] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-registry/index.html
+            - listitem [ref=e440]:
+              - link "Docker setup" [ref=e441] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-docker/index.html
+            - listitem [ref=e444]:
+              - link "Sharding multi-container" [ref=e445] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-shard/index.html
+        - generic [ref=e448]:
+          - button "Playwright AI" [expanded] [ref=e449] [cursor=pointer]
+          - list [ref=e457]:
+            - listitem [ref=e458]:
+              - link "Curriculum hub" [ref=e459] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-ai-agents/index.html
+            - listitem [ref=e462]:
+              - link "Framework + AI (V2)" [ref=e463] [cursor=pointer]:
+                - /url: /playwright/advance-framework-ai.html
+            - listitem [ref=e466]:
+              - link "TTACart + AI live demo" [ref=e467] [cursor=pointer]:
+                - /url: /playwright/ttacart-ai/index.html
+            - listitem [ref=e470]:
+              - link "TTA AI Chat sandbox" [ref=e471] [cursor=pointer]:
+                - /url: /playwright/ai-chat/index.html
+        - generic [ref=e474]:
+          - button "Playwright MCP" [expanded] [ref=e475] [cursor=pointer]
+          - list [ref=e484]:
+            - listitem [ref=e485]:
+              - link "Curriculum hub" [ref=e486] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-mcp/index.html
+        - generic [ref=e489]:
+          - button "Playwright CLI" [expanded] [ref=e490] [cursor=pointer]
+          - list [ref=e497]:
+            - listitem [ref=e498]:
+              - link "Curriculum hub" [ref=e499] [cursor=pointer]:
+                - /url: /playwright/learn/playwright-cli/index.html
+            - listitem [ref=e502]:
+              - link "SnapLocator (Chrome ext)" [ref=e503] [cursor=pointer]:
+                - /url: /playwright/snaplocator.html
+      - generic [ref=e509]:
+        - generic [ref=e510]: © The Testing Academy · 2026
+        - button "Toggle dark mode" [ref=e511] [cursor=pointer]
+    - generic [ref=e514]:
+      - banner [ref=e515]:
+        - button "Open sidebar" [ref=e516] [cursor=pointer]
+        - generic [ref=e519]:
+          - link "Practice" [ref=e520] [cursor=pointer]:
+            - /url: /playwright/index.html
+          - strong [ref=e523]: Multiple Element Filter
+        - generic [ref=e524]:
+          - generic [ref=e525]: Practice
+          - button "Toggle dark mode" [ref=e526] [cursor=pointer]
+      - main [ref=e532]:
+        - region "Master multiple element filters on a real login UI" [ref=e533]:
+          - generic [ref=e534]:
+            - generic [ref=e535]: Locator practice · Login UI
+            - heading [level=1] [ref=e537]:
+              - text: Master
+              - emphasis [ref=e538]: multiple element filters
+              - text: on a real login UI
+            - paragraph [ref=e539]:
+              - text: This dummy login page is built for practising
+              - strong [ref=e540]: allInnerTexts()
+              - text: ","
+              - strong [ref=e541]: locator.all()
+              - text: ","
+              - strong [ref=e542]: "filter({ hasText })"
+              - text: ", and clicking a specific link from many similar links. Your target for the class exercise is the"
+              - strong [ref=e543]: Forgotten Password
+              - text: link in the account panel.
+            - generic [ref=e544]:
+              - generic [ref=e545]:
+                - strong [ref=e546]: "13"
+                - generic [ref=e547]:
+                  - code [ref=e548]: a.list-group-item
+                  - text: account links
+              - generic [ref=e549]:
+                - strong [ref=e550]: "16"
+                - generic [ref=e551]:
+                  - code [ref=e552]: footer a
+                  - text: footer links
+              - generic [ref=e553]:
+                - strong [ref=e554]: "1"
+                - generic [ref=e555]:
+                  - text: Exact
+                  - code [ref=e556]: Forgotten Password
+                  - text: target
+            - group [ref=e557]:
+              - generic "Playwright solution Try the practice on the right first — reveal the snippet only when you need a hint. Show solution" [ref=e558] [cursor=pointer]:
+                - generic [ref=e562]:
+                  - strong [ref=e563]: Playwright solution
+                  - generic [ref=e564]: Try the practice on the right first — reveal the snippet only when you need a hint.
+                - generic [ref=e565]: Show solution
+          - complementary [ref=e566]:
+            - region "Student Login" [ref=e567]:
+              - generic [ref=e568]:
+                - generic [ref=e569]:
+                  - heading "Student Login" [level=2] [ref=e570]
+                  - paragraph [ref=e571]: Practice page for Playwright selectors
+                - generic [ref=e572]: Secure Practice
+              - generic [ref=e573]:
+                - generic [ref=e574]:
+                  - generic [ref=e575]: Email Address
+                  - textbox "Email Address" [ref=e576]:
+                    - /placeholder: student@thetestingacademy.com
+                    - text: pkumarpalli@gmail.com
+                - generic [ref=e577]:
+                  - generic [ref=e578]: Password
+                  - textbox "Password" [active] [ref=e579]:
+                    - /placeholder: Enter your password
+                    - text: Pavan@123456
+                - generic [ref=e580]:
+                  - generic [ref=e581]:
+                    - checkbox "Remember me" [ref=e582]
+                    - text: Remember me
+                  - link "Forget password?" [ref=e583] [cursor=pointer]:
+                    - /url: "#forgotten-password"
+                - button "Login to Practice Account" [ref=e584] [cursor=pointer]
+              - generic "Social login links" [ref=e585]:
+                - link "Continue with GitHub" [ref=e586] [cursor=pointer]:
+                  - /url: "#github-login"
+                - link "Continue with Google" [ref=e587] [cursor=pointer]:
+                  - /url: "#google-login"
+            - region "Account navigation" [ref=e588]:
+              - heading "Account navigation" [level=3] [ref=e589]
+              - generic [ref=e590]:
+                - link "Login ›" [ref=e591] [cursor=pointer]:
+                  - /url: "#login"
+                - link "Register ›" [ref=e592] [cursor=pointer]:
+                  - /url: "#register"
+                - link "Forgotten Password ›" [ref=e593] [cursor=pointer]:
+                  - /url: "#forgotten-password"
+                - link "My Account ›" [ref=e594] [cursor=pointer]:
+                  - /url: "#my-account"
+                - link "Address Book ›" [ref=e595] [cursor=pointer]:
+                  - /url: "#address-book"
+                - link "Wish List ›" [ref=e596] [cursor=pointer]:
+                  - /url: "#wish-list"
+                - link "Order History ›" [ref=e597] [cursor=pointer]:
+                  - /url: "#order-history"
+                - link "Downloads ›" [ref=e598] [cursor=pointer]:
+                  - /url: "#downloads"
+                - link "Recurring Payments ›" [ref=e599] [cursor=pointer]:
+                  - /url: "#recurring-payments"
+                - link "Reward Points ›" [ref=e600] [cursor=pointer]:
+                  - /url: "#reward-points"
+                - link "Returns ›" [ref=e601] [cursor=pointer]:
+                  - /url: "#returns"
+                - link "Transactions ›" [ref=e602] [cursor=pointer]:
+                  - /url: "#transactions"
+                - link "Newsletter ›" [ref=e603] [cursor=pointer]:
+                  - /url: "#newsletter"
+        - region "Teaching cards" [ref=e604]:
+          - article [ref=e605]:
+            - heading "Use case 1 — collect text" [level=3] [ref=e606]
+            - paragraph [ref=e607]: Capture all right-panel link texts and assert the count before clicking the target link.
+            - code [ref=e608]: page.locator('a.list-group-item').allInnerTexts()
+          - article [ref=e609]:
+            - heading "Use case 2 — filter one link" [level=3] [ref=e610]
+            - paragraph [ref=e611]: Filter from many account links and click the one that has exact visible text.
+            - code [ref=e612]: "filter({ hasText: 'Forgotten Password' })"
+          - article [ref=e613]:
+            - heading "Use case 3 — footer links" [level=3] [ref=e614]
+            - paragraph [ref=e615]: Collect every footer anchor, print its text and href, then validate important legal links.
+            - code [ref=e616]: page.locator('footer a').all()
+        - generic [ref=e617]:
+          - generic [ref=e618]:
+            - heading "The Testing Academy" [level=3] [ref=e619]
+            - paragraph [ref=e620]:
+              - text: A public practice page from
+              - strong [ref=e621]: The Testing Academy
+              - text: for learning multiple element filtering, link collection, footer-link traversal, and targeted clicks.
+          - generic [ref=e622]:
+            - heading "Information" [level=4] [ref=e623]
+            - link "About Us" [ref=e624] [cursor=pointer]:
+              - /url: "#about-us"
+            - link "Delivery Information" [ref=e625] [cursor=pointer]:
+              - /url: "#delivery-information"
+            - link "Privacy Policy" [ref=e626] [cursor=pointer]:
+              - /url: "#privacy-policy"
+            - link "Terms & Conditions" [ref=e627] [cursor=pointer]:
+              - /url: "#terms-conditions"
+          - generic [ref=e628]:
+            - heading "Customer Service" [level=4] [ref=e629]
+            - link "Contact Us" [ref=e630] [cursor=pointer]:
+              - /url: "#contact-us"
+            - link "Returns" [ref=e631] [cursor=pointer]:
+              - /url: "#returns-footer"
+            - link "Site Map" [ref=e632] [cursor=pointer]:
+              - /url: "#site-map"
+            - link "Brands" [ref=e633] [cursor=pointer]:
+              - /url: "#brands"
+          - generic [ref=e634]:
+            - heading "Extras" [level=4] [ref=e635]
+            - link "Gift Certificates" [ref=e636] [cursor=pointer]:
+              - /url: "#gift-certificates"
+            - link "Affiliate" [ref=e637] [cursor=pointer]:
+              - /url: "#affiliate"
+            - link "Specials" [ref=e638] [cursor=pointer]:
+              - /url: "#specials"
+            - link "Support Center" [ref=e639] [cursor=pointer]:
+              - /url: "#support-center"
+          - generic [ref=e640]:
+            - heading "My Account" [level=4] [ref=e641]
+            - link "My Account" [ref=e642] [cursor=pointer]:
+              - /url: "#footer-my-account"
+            - link "Order History" [ref=e643] [cursor=pointer]:
+              - /url: "#footer-order-history"
+            - link "Wish List" [ref=e644] [cursor=pointer]:
+              - /url: "#footer-wish-list"
+            - link "Newsletter" [ref=e645] [cursor=pointer]:
+              - /url: "#footer-newsletter"
+  - status: Forgotten Password clicked — now assert the URL/hash or visible toast in Playwright.
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | test('CSS Selectors usage in login page', async ({ page}) => {
+  3  | 
+  4  |     await page.goto("https://app.thetestingacademy.com/playwright/multiple_element_filter");
+  5  | 
+  6  |     await page.locator('#email').fill("pkumarpalli@gmail.com");
+  7  |     await page.locator('#password').fill("Pavan@123456");
+> 8  |     await page.locator('checkbox').check();
+     |                                    ^ Error: locator.check: Test timeout of 30000ms exceeded.
+  9  | 
+  10 |     await page.locator('button[data-testid="login-button"]').click();
+  11 | 
+  12 |     await page.waitForTimeout(3000);
+  13 | 
+  14 | 
+  15 | })
+```
